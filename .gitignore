@@ -1,0 +1,7 @@
+*.lvlps
+*.aliases
+.*UserState/
+*.tdms
+*.tdms_index
+Logs/
+Thumbs.db
